@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEO DOWN - TikTok Video Tool</title>
+<meta name="description" content="LEO DOWN - Herramienta sencilla para videos.">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#060b19;
+ color:#fff;
+}
+header{
+ padding:24px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #1c2d50;
+}
+.logo{
+ font-size:28px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+.logo span{color:#1685ff}
+.status{
+ color:#67e9bd;
+ background:#071b22;
+ border:1px solid #17483d;
+ padding:10px 15px;
+ border-radius:30px;
+ font-size:13px;
+}
+main{
+ max-width:760px;
+ margin:auto;
+ padding:30px 20px;
+}
+.hero{
+ text-align:center;
+ padding:45px 5px;
+}
+.tag{
+ color:#218bff;
+ letter-spacing:6px;
+ font-size:14px;
+ font-weight:bold;
+}
+h1{
+ font-size:43px;
+ line-height:1.2;
+ margin:28px 0;
+}
+h1 span{color:#1685ff}
+.subtitle{
+ color:#a5b4d0;
+ font-size:18px;
+ line-height:1.6;
+}
+.ad{
+ border:1px dashed #253651;
+ background:#080f20;
+ border-radius:22px;
+ padding:40px 15px;
+ text-align:center;
+ color:#71809c;
+ margin:25px 0;
+}
+.ad strong{
+ display:block;
+ letter-spacing:4px;
+ font-size:13px;
+ margin-bottom:12px;
+}
+.card{
+ background:#0c162a;
+ border:1px solid #213657;
+ border-radius:25px;
+ padding:25px;
+ margin:25px 0;
+}
+label{
+ display:block;
+ margin-bottom:15px;
+ font-size:18px;
+}
+input{
+ width:100%;
+ padding:20px;
+ border-radius:18px;
+ border:1px solid #294568;
+ background:#050b18;
+ color:#fff;
+ font-size:17px;
+ outline:none;
+}
+input:focus{border-color:#1685ff}
+button{
+ width:100%;
+ padding:20px;
+ border-radius:17px;
+ border:0;
+ font-size:17px;
+ font-weight:bold;
+ margin-top:16px;
+ cursor:pointer;
+}
+.primary{
+ background:linear-gradient(110deg,#1685ff,#0753d1);
+ color:white;
+}
+.secondary{
+ background:#111e33;
+ color:#c4d2e7;
+ border:1px solid #2b4163;
+}
+button:disabled{
+ opacity:.5;
+ cursor:not-allowed;
+}
+.message{
+ margin-top:20px;
+ padding:18px;
+ border-radius:15px;
+ background:#101e33;
+ color:#c5d5ee;
+ line-height:1.6;
+ display:none;
+}
+.features{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;
+ margin:25px 0;
+}
+.feature{
+ text-align:center;
+ padding:22px 10px;
+ background:#0c162a;
+ border:1px solid #1d3150;
+ border-radius:18px;
+}
+.feature .emoji{
+ font-size:28px;
+ margin-bottom:10px;
+}
+.feature h3{font-size:15px}
+.feature p{
+ color:#8d9db8;
+ font-size:13px;
+ line-height:1.5;
+}
+footer{
+ text-align:center;
+ color:#71809b;
+ font-size:13px;
+ padding:30px 10px;
+}
+@media(max-width:480px){
+ h1{font-size:36px}
+ main{padding:20px 16px}
+ .hero{padding:35px 0}
+ .features{gap:8px}
+ .feature{padding:17px 7px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">LEO <span>DOWN</span></div>
+ <div class="status">● SISTEMA ONLINE</div>
+</header>
+
+<main>
+
+<section class="hero">
+ <div class="tag">TIKTOK VIDEO TOOL</div>
+ <h1>Descarga videos<br><span>en segundos</span></h1>
+ <p class="subtitle">Pega el enlace de tu video para comenzar.</p>
+</section>
+
+<div class="ad">
+ <strong>ADVERTISEMENT</strong>
+ Espacio publicitario
+</div>
+
+<section class="card">
+ <label for="videoUrl">Enlace de TikTok</label>
+ <input id="videoUrl" type="url"
+ placeholder="Pega aquí tu enlace de TikTok">
+
+ <button class="primary" id="analyzeBtn" onclick="analyze()">
+ 🔎 ANALIZAR VIDEO
+ </button>
+
+ <button class="secondary" id="downloadBtn" onclick="downloadVideo()" disabled>
+ ↓ DESCARGAR VIDEO
+ </button>
+
+ <div class="message" id="message"></div>
+
+ <p class="subtitle" style="font-size:14px;margin-top:22px">
+ Introduce un enlace de TikTok. El sistema comprobará el enlace.
+ La descarga requiere un motor compatible conectado.
+ </p>
+</section>
+
+<div class="ad">
+ <strong>ADVERTISEMENT</strong>
+ Publicidad patrocinada
+</div>
+
+<section class="features">
+ <div class="feature">
+  <div class="emoji">⚡</div>
+  <h3>Rápido</h3>
+  <p>Interfaz sencilla</p>
+ </div>
+ <div class="feature">
+  <div class="emoji">📱</div>
+  <h3>Móvil</h3>
+  <p>Optimizado para teléfonos</p>
+ </div>
+ <div class="feature">
+  <div class="emoji">🔗</div>
+  <h3>Sencillo</h3>
+  <p>Solo pega el enlace</p>
+ </div>
+</section>
+
+<div class="ad">
+ <strong>ADVERTISEMENT</strong>
+ Espacio publicitario
+</div>
+
+</main>
+
+<footer>
+ LEO DOWN © 2026 · Herramienta de video<br>
+ Usa contenido que tengas permiso para descargar.
+</footer>
+
+<script>
+const input=document.getElementById("videoUrl");
+const message=document.getElementById("message");
+const downloadBtn=document.getElementById("downloadBtn");
+
+function showMessage(text){
+ message.style.display="block";
+ message.textContent=text;
+}
+
+function analyze(){
+ const url=input.value.trim();
+
+ if(!url){
+  showMessage("⚠️ Primero pega un enlace de TikTok.");
+  return;
+ }
+
+ try{
+  const parsed=new URL(url);
+  const host=parsed.hostname.toLowerCase();
+
+  if(
+   parsed.protocol!=="https:" ||
+   !(host==="tiktok.com" || host.endsWith(".tiktok.com"))
+  ){
+   showMessage("❌ El enlace no parece ser un enlace válido de TikTok.");
+   downloadBtn.disabled=true;
+   return;
+  }
+
+  showMessage("✅ Enlace válido. El motor de descarga todavía debe conectarse.");
+  downloadBtn.disabled=false;
+
+ }catch(e){
+  showMessage("❌ El enlace no es válido. Revísalo e inténtalo nuevamente.");
+  downloadBtn.disabled=true;
+ }
+}
+
+function downloadVideo(){
+ showMessage("ℹ️ El enlace es válido, pero el motor de descarga aún no está conectado.");
+}
+</script>
+
+</body>
+</html>
